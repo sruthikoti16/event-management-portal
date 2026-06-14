@@ -1,0 +1,146 @@
+.app{
+    width:100%;
+    height:100vh;
+    background: linear-gradient(135deg,#dbeafe,#bfdbfe);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.app .container{
+    width:420px;
+    min-height:450px;
+    background:#ffffff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+    animation:fadeSlideIn .4s ease;
+}
+
+@keyframes fadeSlideIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* HEADER */
+.app .container .container-header{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+}
+
+.app .container .container-header img{
+    width:120px;
+    height:auto;
+    margin-bottom:10px;
+}
+
+.app .container .container-header label{
+    color:#1e3a8a;
+    font-size:24pt;
+    font-weight:bold;
+}
+
+.subtitle{
+    margin-top:5px;
+    color:#666;
+    font-size:14px;
+}
+/* CONTENT */
+.app .container .container-content{
+    padding:25px 35px;
+    display:flex;
+    flex-direction:column;
+}
+
+.app .container .container-content label{
+    font-size:14px;
+    font-weight:600;
+    margin-bottom:6px;
+    color:#333;
+}
+
+.app .container .container-content .input-group{
+    height:45px;
+    border:1px solid #d1d5db;
+    border-radius:10px;
+    margin-bottom:18px;
+    display:flex;
+    align-items:center;
+    position:relative;
+    background:#f9fafb;
+}
+
+.app .container .container-content .input-group img{
+    width:18px;
+    height:18px;
+    position:absolute;
+    left:12px;
+}
+
+.app .container .container-content input{
+    width:100%;
+    height:100%;
+    border:none;
+    outline:none;
+    background:transparent;
+    padding-left:40px;
+    font-size:15px;
+}
+
+.app .container .container-content input.error{
+    border:1px solid red;
+    background:#fff5f5;
+}
+
+.app .container .container-content button{
+    height:48px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+    margin-top:10px;
+    margin-bottom:20px;
+    transition:.3s;
+}
+
+.app .container .container-content button:hover{
+    background:#1d4ed8;
+    cursor:pointer;
+}
+
+.app .container .container-content p{
+    text-align:center;
+    margin:0;
+    font-size:15px;
+}
+
+.app .container .container-content span{
+    color:#2563eb;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.app .container .container-content span:hover{
+    text-decoration:underline;
+}
+
+/* FOOTER */
+.app .container .container-footer{
+    text-align:center;
+    font-size:12px;
+    color:#666;
+    padding:15px;
+    border-top:1px solid #eee;
+}

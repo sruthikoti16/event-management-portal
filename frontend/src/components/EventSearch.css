@@ -1,0 +1,62 @@
+.event-search,
+.event-history,
+.registered-events {
+    padding: 30px;
+    margin-left: 220px; /* Adjust if your sidebar width differs */
+}
+
+.event-search h1,
+.event-history h1,
+.registered-events h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.event-search input {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.event-search table,
+.event-history table,
+.registered-events table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+}
+
+.event-search th,
+.event-search td,
+.event-history th,
+.event-history td,
+.registered-events th,
+.registered-events td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+.event-search th,
+.event-history th,
+.registered-events th {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.event-search tr:nth-child(even),
+.event-history tr:nth-child(even),
+.registered-events tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.event-search tr:hover,
+.event-history tr:hover,
+.registered-events tr:hover {
+    background-color: #ddd;
+}

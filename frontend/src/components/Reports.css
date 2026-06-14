@@ -1,0 +1,39 @@
+.page-container {
+    padding: 25px;
+}
+
+.page-container h1 {
+    margin-bottom: 25px;
+    color: #0d5cab;
+}
+
+.page-container table {
+    width: 80%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.page-container th {
+    background-color: #0d5cab;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+.page-container td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.page-container tr:nth-child(even) {
+    background-color: #f5f5f5;
+}
+
+.page-container input[type="date"] {
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
